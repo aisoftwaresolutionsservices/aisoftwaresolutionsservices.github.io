@@ -287,7 +287,11 @@ async function api(body) {
   const res = await fetch(API, { method: 'POST', body: JSON.stringify(Object.assign({ type: 'data' }, body)) });  // text/plain: no CORS preflight
   if (!res.ok) throw new Error('The office system answered ' + res.status);
   const txt = await res.text();
-  try { return JSON.parse(txt); } catch (e) { throw new Error('The office system is not updated yet (no data answer).'); }
+  let out;
+  try { out = JSON.parse(txt); } catch (e) { throw new Error('The office system is not updated yet (no data answer).'); }
+  // before DataApi.gs is added, doPost treats this as a website enquiry and asks for a name
+  if (out && out.ok === false && /enter your name/i.test(out.error || '')) throw new Error('The office system is not updated yet. Add the DataApi file and deploy a new version.');
+  return out;
 }
 
 async function saveLocal() { await store.set('data', S.data); await store.set('outbox', S.outbox); }

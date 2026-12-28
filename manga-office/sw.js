@@ -1,8 +1,8 @@
 /* Manga Office — offline shell. Keeps the app's own files on the phone so it opens
    without internet. Records live in the page's own storage (IndexedDB), not here.
    Change VERSION whenever app.js or style.css changes, so phones take the new files. */
-const VERSION = 'manga-office-v1';
-const SHELL = ['./', 'index.html', 'style.css?v=1', 'config.js?v=1', 'app.js?v=1', 'demo.js?v=1', 'manifest.webmanifest',
+const VERSION = 'manga-office-v2';
+const SHELL = ['./', 'index.html', 'style.css?v=2', 'config.js?v=2', 'app.js?v=2', 'demo.js?v=2', 'manifest.webmanifest',
   'img/manga-logo.png', 'img/ais-logo.png', 'img/icon-192.png', 'img/icon-512.png'];
 
 self.addEventListener('install', e => {
