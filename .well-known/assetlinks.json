@@ -1,8 +1,26 @@
-[{
-  "relation": ["delegate_permission/common.handle_all_urls"],
-  "target": {
-    "namespace": "android_app",
-    "package_name": "com.ahliyimam.onehouse",
-    "sha256_cert_fingerprints": ["7A:53:BB:8F:A5:1F:8E:F3:AF:D4:C9:4F:73:F8:F3:00:6A:98:75:05:28:64:61:8F:DD:B8:1A:61:BE:1F:50:74"]
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.ahliyimam.onehouse",
+      "sha256_cert_fingerprints": [
+        "7A:53:BB:8F:A5:1F:8E:F3:AF:D4:C9:4F:73:F8:F3:00:6A:98:75:05:28:64:61:8F:DD:B8:1A:61:BE:1F:50:74"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.ahliyimam.quranicfinger.lawal",
+      "sha256_cert_fingerprints": [
+        "BD:9F:4A:46:6B:C1:2F:B0:82:33:45:38:85:F7:48:F0:E2:F6:7C:CF:D3:50:9A:A3:1B:B0:46:98:79:35:2D:A8"
+      ]
+    }
   }
-}]
+]
